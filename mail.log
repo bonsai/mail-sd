@@ -1,0 +1,441 @@
+2026-02-10 18:15:03+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:15:03+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:15:03+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:17:06,024 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:17:06,024 WARN received SIGTERM indicating exit request
+2026-02-10 18:17:09+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:17:09+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:17:09+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:19:11,294 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:19:11,295 WARN received SIGTERM indicating exit request
+2026-02-10 18:19:14+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:19:14+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:19:14+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:21:16,691 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:21:16,692 WARN received SIGTERM indicating exit request
+2026-02-10 18:21:19+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:21:19+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:21:19+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:23:21,671 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:23:21,671 WARN received SIGTERM indicating exit request
+2026-02-10 18:23:24+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:23:24+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:23:24+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:25:26,608 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:25:26,610 WARN received SIGTERM indicating exit request
+2026-02-10 18:25:30+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:25:30+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:25:30+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:27:31,997 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:27:31,998 WARN received SIGTERM indicating exit request
+2026-02-10 18:27:34+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:27:34+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:27:34+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:29:36,542 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:29:36,543 WARN received SIGTERM indicating exit request
+2026-02-10 18:29:39+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:29:39+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:29:39+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:31:41,139 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:31:41,140 WARN received SIGTERM indicating exit request
+2026-02-10 18:31:43+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:31:43+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:31:43+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:33:45,740 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:33:45,741 WARN received SIGTERM indicating exit request
+2026-02-10 18:33:48+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:33:48+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:33:48+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:35:50,337 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:35:50,338 WARN received SIGTERM indicating exit request
+2026-02-10 18:35:53+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:35:53+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:35:53+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:37:55,152 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:37:55,153 WARN received SIGTERM indicating exit request
+2026-02-10 18:37:57+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:37:58+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:37:58+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:39:59,845 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:39:59,846 WARN received SIGTERM indicating exit request
+2026-02-10 18:40:02+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:40:02+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:40:02+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:42:04,714 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:42:04,715 WARN received SIGTERM indicating exit request
+2026-02-10 18:42:07+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:42:07+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:42:07+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:44:09,540 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:44:09,540 WARN received SIGTERM indicating exit request
+2026-02-10 18:44:12+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:44:12+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:44:12+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:50:18+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:50:18+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:50:18+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:52:20,211 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:52:20,218 WARN received SIGTERM indicating exit request
+2026-02-10 18:52:22+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:52:22+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:52:23+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:54:24,822 WARN exited: mailserver (exit status 1; not expected)
+2026-02-10 18:54:24,823 WARN received SIGTERM indicating exit request
+2026-02-10 18:54:27+00:00 INFO  start-mailserver.sh: Welcome to docker-mailserver v15.1.0
+2026-02-10 18:54:27+00:00 INFO  start-mailserver.sh: Checking configuration
+2026-02-10 18:54:27+00:00 INFO  start-mailserver.sh: Configuring mail server
+2026-02-10 18:54:59+00:00 INFO  start-mailserver.sh: Starting daemons
+2026-02-10 18:55:02+00:00 INFO  start-mailserver.sh: mail.local is up and running
+2026-02-10T18:55:00.523129+00:00 mail dovecot: master: Dovecot v2.3.19.1 (9b53102964) starting up for imap, lmtp (core dumps disabled)
+2026-02-10T18:55:01.171599+00:00 mail opendkim[751]: OpenDKIM Filter v2.11.0 starting (args: -f)
+2026-02-10T18:55:01.492687+00:00 mail opendmarc[760]: OpenDMARC Filter v1.4.2 starting (args: -f -p inet:8893@localhost -P /var/run/opendmarc/opendmarc.pid)
+2026-02-10T18:55:01.492747+00:00 mail opendmarc[760]: additional trusted authentication services: mail.local
+2026-02-10T18:55:02.487713+00:00 mail postfix/postfix-script[863]: starting the Postfix mail system
+2026-02-10T18:55:02.507366+00:00 mail postfix/master[864]: daemon started -- version 3.7.11, configuration /etc/postfix
+2026-02-10T18:55:03.453426+00:00 mail amavis[808]: starting. /usr/sbin/amavisd at mail.local amavis-2.13.0 (20230106), Unicode aware, LC_CTYPE="C.UTF-8"
+2026-02-10T18:55:03.453538+00:00 mail amavis[808]: perl=5.036000, user=, EUID: 999 (999);  group=(), EGID: 999 999 (999 999)
+2026-02-10T18:55:03.532791+00:00 mail amavis[808]: Net::Server: Group Not Defined.  Defaulting to EGID '999 999'
+2026-02-10T18:55:03.532894+00:00 mail amavis[808]: Net::Server: User Not Defined.  Defaulting to EUID '999'
+2026-02-10T18:55:03.547467+00:00 mail amavis[808]: No ext program for   .zoo, tried: zoo
+2026-02-10T18:55:03.547726+00:00 mail amavis[808]: No ext program for   .doc, tried: ripole
+2026-02-10T18:55:03.549130+00:00 mail amavis[808]: No ext program for   .zst, tried: unzstd
+2026-02-10T18:55:03.549208+00:00 mail amavis[808]: No decoder for       .F   
+2026-02-10T18:55:03.549222+00:00 mail amavis[808]: No decoder for       .doc 
+2026-02-10T18:55:03.549234+00:00 mail amavis[808]: No decoder for       .zoo 
+2026-02-10T18:55:03.549247+00:00 mail amavis[808]: No decoder for       .zst 
+2026-02-10T18:55:16.701688+00:00 mail postfix/submission/smtpd[933]: connect from unknown[172.18.0.1]
+2026-02-10T18:55:16.779968+00:00 mail postfix/submission/smtpd[933]: lost connection after EHLO from unknown[172.18.0.1]
+2026-02-10T18:55:16.780407+00:00 mail postfix/submission/smtpd[933]: disconnect from unknown[172.18.0.1] ehlo=1 commands=1
+2026-02-10T18:55:39.939324+00:00 mail postfix/submission/smtpd[933]: connect from unknown[172.18.0.1]
+2026-02-10T18:55:39.987266+00:00 mail postfix/submission/smtpd[933]: lost connection after EHLO from unknown[172.18.0.1]
+2026-02-10T18:55:39.987712+00:00 mail postfix/submission/smtpd[933]: disconnect from unknown[172.18.0.1] ehlo=1 commands=1
+2026-02-10T18:56:01.986172+00:00 mail postfix/submission/smtpd[933]: connect from unknown[172.18.0.1]
+2026-02-10T18:56:02.041767+00:00 mail postfix/trivial-rewrite[1006]: warning: do not list domain mail.local in BOTH mydestination and virtual_mailbox_domains
+2026-02-10T18:56:02.061639+00:00 mail postfix/submission/smtpd[933]: 0EFB1398: client=unknown[172.18.0.1], sasl_method=PLAIN, sasl_username=user@mail.local
+2026-02-10T18:56:02.066929+00:00 mail postfix/sender-cleanup/cleanup[1007]: 0EFB1398: replace: header MIME-Version: 1.0 from unknown[172.18.0.1]; from=<user@mail.local> to=<recipient@example.com> proto=ESMTP helo=<[10.175.205.223]>: MIME-Version: 1.0
+2026-02-10T18:56:02.066985+00:00 mail postfix/sender-cleanup/cleanup[1007]: 0EFB1398: message-id=<>
+2026-02-10T18:56:02.109748+00:00 mail opendkim[751]: 0EFB1398: no signing table match for 'user@mail.local'
+2026-02-10T18:56:02.112071+00:00 mail opendkim[751]: 0EFB1398: no signature data
+2026-02-10T18:56:02.116418+00:00 mail postfix/qmgr[866]: 0EFB1398: from=<user@mail.local>, size=453, nrcpt=1 (queue active)
+2026-02-10T18:56:02.119234+00:00 mail postfix/submission/smtpd[933]: disconnect from unknown[172.18.0.1] ehlo=1 auth=1 mail=1 rcpt=1 data=1 quit=1 commands=6
+2026-02-10T18:56:02.366503+00:00 mail postfix/smtpd-amavis/smtpd[1010]: connect from localhost[127.0.0.1]
+2026-02-10T18:56:02.369058+00:00 mail postfix/trivial-rewrite[1006]: warning: do not list domain mail.local in BOTH mydestination and virtual_mailbox_domains
+2026-02-10T18:56:02.381045+00:00 mail postfix/smtpd-amavis/smtpd[1010]: 5CF9C3DF: client=localhost[127.0.0.1]
+2026-02-10T18:56:02.384916+00:00 mail postfix/cleanup[1011]: 5CF9C3DF: message-id=<DSNLww9zKEUSpV5@mail.local>
+2026-02-10T18:56:02.393014+00:00 mail postfix/qmgr[866]: 5CF9C3DF: from=<>, size=2531, nrcpt=1 (queue active)
+2026-02-10T18:56:02.393478+00:00 mail postfix/trivial-rewrite[1006]: warning: do not list domain mail.local in BOTH mydestination and virtual_mailbox_domains
+2026-02-10T18:56:02.398607+00:00 mail amavis[913]: (00913-01) Blocked BAD-HEADER-0 {BouncedOpenRelay,Quarantined}, [172.18.0.1]:52560 <user@mail.local> -> <recipient@example.com>, quarantine: L/badh-Lww9zKEUSpV5, Queue-ID: 0EFB1398, mail_id: Lww9zKEUSpV5, Hits: -, size: 419, 258 ms
+2026-02-10T18:56:02.401002+00:00 mail postfix/smtp-amavis/smtp[1008]: 0EFB1398: to=<recipient@example.com>, relay=127.0.0.1[127.0.0.1]:10024, delay=0.36, delays=0.07/0.02/0.01/0.25, dsn=2.5.0, status=sent (250 2.5.0 Ok, id=00913-01, BOUNCE)
+2026-02-10T18:56:02.401578+00:00 mail postfix/qmgr[866]: 0EFB1398: removed
+2026-02-10T18:56:02.423094+00:00 mail postfix/local[1012]: 5CF9C3DF: to=<user@mail.local>, relay=local, delay=0.05, delays=0.02/0.01/0/0.02, dsn=5.1.1, status=bounced (unknown user: "user")
+2026-02-10T18:56:02.424083+00:00 mail postfix/qmgr[866]: 5CF9C3DF: removed
+2026-02-10T18:58:42.849202+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.1, lip=172.18.0.2, mpid=1256, session=<KP4i2HxKOI2sEgAB>
+2026-02-10T18:58:42.874098+00:00 mail dovecot: imap(user@mail.local)<1256><KP4i2HxKOI2sEgAB>: Disconnected: Logged out in=50 out=865 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T18:59:22.282650+00:00 mail postfix/anvil[938]: statistics: max connection rate 3/60s for (submission:172.18.0.1) at Feb 10 18:56:01
+2026-02-10T18:59:22.282716+00:00 mail postfix/anvil[938]: statistics: max connection count 1 for (submission:172.18.0.1) at Feb 10 18:55:16
+2026-02-10T18:59:22.282738+00:00 mail postfix/anvil[938]: statistics: max cache size 1 at Feb 10 18:55:16
+2026-02-10T19:01:02.378614+00:00 mail postfix/smtpd-amavis/smtpd[1010]: timeout after END-OF-MESSAGE from localhost[127.0.0.1]
+2026-02-10T19:01:02.378693+00:00 mail postfix/smtpd-amavis/smtpd[1010]: disconnect from localhost[127.0.0.1] ehlo=1 mail=1 rcpt=1 data=1 commands=4
+2026-02-10T19:09:20.540974+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2210, session=<7/Ek/nxKUKisEgAD>
+2026-02-10T19:09:20.620968+00:00 mail dovecot: imap(user@mail.local)<2210><7/Ek/nxKUKisEgAD>: Disconnected: Logged out in=53 out=865 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:09:30.659718+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2227, session=<DtK//nxKLKqsEgAD>
+2026-02-10T19:09:30.670111+00:00 mail dovecot: imap(user@mail.local)<2227><DtK//nxKLKqsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:09:40.707007+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2244, session=<fiJZ/3xKcq6sEgAD>
+2026-02-10T19:09:40.715081+00:00 mail dovecot: imap(user@mail.local)<2244><fiJZ/3xKcq6sEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:09:50.754565+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2261, session=<BHjy/3xKRpasEgAD>
+2026-02-10T19:09:50.762521+00:00 mail dovecot: imap(user@mail.local)<2261><BHjy/3xKRpasEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:10:00.797605+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2278, session=<uraLAH1KSu2sEgAD>
+2026-02-10T19:10:00.805732+00:00 mail dovecot: imap(user@mail.local)<2278><uraLAH1KSu2sEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:10:10.839045+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2295, session=<JO8kAX1KJMmsEgAD>
+2026-02-10T19:10:10.846609+00:00 mail dovecot: imap(user@mail.local)<2295><JO8kAX1KJMmsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:10:20.883457+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2312, session=<pDC+AX1KUL6sEgAD>
+2026-02-10T19:10:20.891318+00:00 mail dovecot: imap(user@mail.local)<2312><pDC+AX1KUL6sEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:10:30.928581+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2329, session=</XpXAn1KxqGsEgAD>
+2026-02-10T19:10:30.935879+00:00 mail dovecot: imap(user@mail.local)<2329></XpXAn1KxqGsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:10:40.967810+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2346, session=<MqvwAn1KTLmsEgAD>
+2026-02-10T19:10:40.974536+00:00 mail dovecot: imap(user@mail.local)<2346><MqvwAn1KTLmsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:10:51.012570+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2363, session=<wO6JA31KapasEgAD>
+2026-02-10T19:10:51.019472+00:00 mail dovecot: imap(user@mail.local)<2363><wO6JA31KapasEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:11:01.054207+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2380, session=<OCojBH1K/tSsEgAD>
+2026-02-10T19:11:01.060884+00:00 mail dovecot: imap(user@mail.local)<2380><OCojBH1K/tSsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:11:11.094885+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2397, session=<d1y8BH1K1qmsEgAD>
+2026-02-10T19:11:11.102080+00:00 mail dovecot: imap(user@mail.local)<2397><d1y8BH1K1qmsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:11:21.136150+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2414, session=<QpZVBX1KgImsEgAD>
+2026-02-10T19:11:21.144288+00:00 mail dovecot: imap(user@mail.local)<2414><QpZVBX1KgImsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:11:31.180943+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2431, session=<AdbuBX1KSpmsEgAD>
+2026-02-10T19:11:31.187804+00:00 mail dovecot: imap(user@mail.local)<2431><AdbuBX1KSpmsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:11:41.220768+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2448, session=<sQyIBn1KCKqsEgAD>
+2026-02-10T19:11:41.227543+00:00 mail dovecot: imap(user@mail.local)<2448><sQyIBn1KCKqsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:11:51.264677+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2465, session=<l04hB31KdoysEgAD>
+2026-02-10T19:11:51.272108+00:00 mail dovecot: imap(user@mail.local)<2465><l04hB31KdoysEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:12:01.316749+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2482, session=<Uq26B31KrMusEgAD>
+2026-02-10T19:12:01.324102+00:00 mail dovecot: imap(user@mail.local)<2482><Uq26B31KrMusEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:12:11.358896+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2499, session=<WOpTCH1KcMmsEgAD>
+2026-02-10T19:12:11.367453+00:00 mail dovecot: imap(user@mail.local)<2499><WOpTCH1KcMmsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:12:21.404787+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2516, session=<my7tCH1KbJusEgAD>
+2026-02-10T19:12:21.414575+00:00 mail dovecot: imap(user@mail.local)<2516><my7tCH1KbJusEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:12:31.474364+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2533, session=<M3yGCX1K8oisEgAD>
+2026-02-10T19:12:31.506649+00:00 mail dovecot: imap(user@mail.local)<2533><M3yGCX1K8oisEgAD>: Disconnected: Logged out in=53 out=865 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:12:41.540477+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2550, session=<vnMgCn1KzOisEgAD>
+2026-02-10T19:12:41.550065+00:00 mail dovecot: imap(user@mail.local)<2550><vnMgCn1KzOisEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:12:51.587764+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2567, session=<z8O5Cn1K/OGsEgAD>
+2026-02-10T19:12:51.597549+00:00 mail dovecot: imap(user@mail.local)<2567><z8O5Cn1K/OGsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:13:01.633498+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2584, session=<Hg1TC31K5uqsEgAD>
+2026-02-10T19:13:01.640325+00:00 mail dovecot: imap(user@mail.local)<2584><Hg1TC31K5uqsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:13:11.676143+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2601, session=<YkDsC31KaLCsEgAD>
+2026-02-10T19:13:11.683963+00:00 mail dovecot: imap(user@mail.local)<2601><YkDsC31KaLCsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:13:21.722342+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2618, session=<i5aFDH1KjNKsEgAD>
+2026-02-10T19:13:21.730457+00:00 mail dovecot: imap(user@mail.local)<2618><i5aFDH1KjNKsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:13:31.766054+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2635, session=<idgeDX1KXJGsEgAD>
+2026-02-10T19:13:31.773038+00:00 mail dovecot: imap(user@mail.local)<2635><idgeDX1KXJGsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:13:41.806962+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2652, session=<mAy4DX1KYIKsEgAD>
+2026-02-10T19:13:41.813513+00:00 mail dovecot: imap(user@mail.local)<2652><mAy4DX1KYIKsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:13:51.852689+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2669, session=<aFNRDn1KlJesEgAD>
+2026-02-10T19:13:51.860519+00:00 mail dovecot: imap(user@mail.local)<2669><aFNRDn1KlJesEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:14:01.896518+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2686, session=<sZPqDn1KFLisEgAD>
+2026-02-10T19:14:01.903561+00:00 mail dovecot: imap(user@mail.local)<2686><sZPqDn1KFLisEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:14:11.945713+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2703, session=<HuaDD31KOoisEgAD>
+2026-02-10T19:14:11.952578+00:00 mail dovecot: imap(user@mail.local)<2703><HuaDD31KOoisEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:14:21.988957+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2720, session=<di4dEH1Kbo6sEgAD>
+2026-02-10T19:14:21.996352+00:00 mail dovecot: imap(user@mail.local)<2720><di4dEH1Kbo6sEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:14:32.031252+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2737, session=<9Gy2EH1K2OmsEgAD>
+2026-02-10T19:14:32.037789+00:00 mail dovecot: imap(user@mail.local)<2737><9Gy2EH1K2OmsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:14:42.070088+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2754, session=<MppPEX1KxIGsEgAD>
+2026-02-10T19:14:42.076558+00:00 mail dovecot: imap(user@mail.local)<2754><MppPEX1KxIGsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:14:52.111196+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2771, session=<NdHoEX1KqqasEgAD>
+2026-02-10T19:14:52.118417+00:00 mail dovecot: imap(user@mail.local)<2771><NdHoEX1KqqasEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:15:02.152373+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2788, session=<vAiCEn1KFLCsEgAD>
+2026-02-10T19:15:02.158986+00:00 mail dovecot: imap(user@mail.local)<2788><vAiCEn1KFLCsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:15:12.199374+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2805, session=<flIbE31KtpasEgAD>
+2026-02-10T19:15:12.206172+00:00 mail dovecot: imap(user@mail.local)<2805><flIbE31KtpasEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:15:22.244802+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2822, session=<zZu0E31KwOysEgAD>
+2026-02-10T19:15:22.251322+00:00 mail dovecot: imap(user@mail.local)<2822><zZu0E31KwOysEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:15:32.285581+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2839, session=</9JNFH1KoNqsEgAD>
+2026-02-10T19:15:32.293456+00:00 mail dovecot: imap(user@mail.local)<2839></9JNFH1KoNqsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:15:42.325481+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2856, session=<awXnFH1KYsqsEgAD>
+2026-02-10T19:15:42.333335+00:00 mail dovecot: imap(user@mail.local)<2856><awXnFH1KYsqsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:15:52.371771+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2873, session=<V0yAFX1KpJOsEgAD>
+2026-02-10T19:15:52.378581+00:00 mail dovecot: imap(user@mail.local)<2873><V0yAFX1KpJOsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:16:02.414070+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2890, session=<v4wZFn1KMuWsEgAD>
+2026-02-10T19:16:02.421108+00:00 mail dovecot: imap(user@mail.local)<2890><v4wZFn1KMuWsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:16:12.453958+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2907, session=<2ruyFn1K/tSsEgAD>
+2026-02-10T19:16:12.461623+00:00 mail dovecot: imap(user@mail.local)<2907><2ruyFn1K/tSsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:16:22.504929+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2924, session=<+RpMF31KBrisEgAD>
+2026-02-10T19:16:22.512085+00:00 mail dovecot: imap(user@mail.local)<2924><+RpMF31KBrisEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:16:32.546427+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2941, session=<eFTlF31KXOSsEgAD>
+2026-02-10T19:16:32.553104+00:00 mail dovecot: imap(user@mail.local)<2941><eFTlF31KXOSsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:16:42.583398+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2958, session=<knl+GH1KQuSsEgAD>
+2026-02-10T19:16:42.589524+00:00 mail dovecot: imap(user@mail.local)<2958><knl+GH1KQuSsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:16:52.625553+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2975, session=<dLYXGX1K1tqsEgAD>
+2026-02-10T19:16:52.632042+00:00 mail dovecot: imap(user@mail.local)<2975><dLYXGX1K1tqsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:17:02.667489+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=2995, session=<c++wGX1KrtysEgAD>
+2026-02-10T19:17:02.674020+00:00 mail dovecot: imap(user@mail.local)<2995><c++wGX1KrtysEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:17:12.713491+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3012, session=<GDlKGn1K0JCsEgAD>
+2026-02-10T19:17:12.719938+00:00 mail dovecot: imap(user@mail.local)<3012><GDlKGn1K0JCsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:17:22.754970+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3029, session=<j3PjGn1KqOKsEgAD>
+2026-02-10T19:17:22.762385+00:00 mail dovecot: imap(user@mail.local)<3029><j3PjGn1KqOKsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:17:32.798196+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3046, session=<k7F8G31KfsGsEgAD>
+2026-02-10T19:17:32.804791+00:00 mail dovecot: imap(user@mail.local)<3046><k7F8G31KfsGsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:17:42.832190+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3063, session=<HM4VHH1KZLisEgAD>
+2026-02-10T19:17:42.839512+00:00 mail dovecot: imap(user@mail.local)<3063><HM4VHH1KZLisEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:17:52.874752+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3080, session=</QqvHH1KJIWsEgAD>
+2026-02-10T19:17:52.881948+00:00 mail dovecot: imap(user@mail.local)<3080></QqvHH1KJIWsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:18:02.918443+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3097, session=<Ak1IHX1KptesEgAD>
+2026-02-10T19:18:02.925582+00:00 mail dovecot: imap(user@mail.local)<3097><Ak1IHX1KptesEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:18:13.026040+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3114, session=<LzfiHX1K/KSsEgAD>
+2026-02-10T19:18:13.052695+00:00 mail dovecot: imap(user@mail.local)<3114><LzfiHX1K/KSsEgAD>: Disconnected: Logged out in=53 out=865 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:18:23.104940+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3131, session=<Z0V8Hn1KppesEgAD>
+2026-02-10T19:18:23.113723+00:00 mail dovecot: imap(user@mail.local)<3131><Z0V8Hn1KppesEgAD>: Disconnected: Logged out in=53 out=865 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:18:33.161506+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3148, session=<R8QVH31KGIisEgAD>
+2026-02-10T19:18:33.170964+00:00 mail dovecot: imap(user@mail.local)<3148><R8QVH31KGIisEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:18:43.210259+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3165, session=<pxqvH31KDqasEgAD>
+2026-02-10T19:18:43.218611+00:00 mail dovecot: imap(user@mail.local)<3165><pxqvH31KDqasEgAD>: Disconnected: Logged out in=53 out=865 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:18:53.253744+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3182, session=<+1hIIH1K1KqsEgAD>
+2026-02-10T19:18:53.260127+00:00 mail dovecot: imap(user@mail.local)<3182><+1hIIH1K1KqsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:19:03.304877+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3199, session=<4bLhIH1KBousEgAD>
+2026-02-10T19:19:03.314939+00:00 mail dovecot: imap(user@mail.local)<3199><4bLhIH1KBousEgAD>: Disconnected: Logged out in=53 out=865 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:19:13.357153+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3216, session=<nxx7IX1KFpysEgAD>
+2026-02-10T19:19:13.365263+00:00 mail dovecot: imap(user@mail.local)<3216><nxx7IX1KFpysEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:19:23.403439+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3233, session=<L2QUIn1KdI+sEgAD>
+2026-02-10T19:19:23.412078+00:00 mail dovecot: imap(user@mail.local)<3233><L2QUIn1KdI+sEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:19:33.447230+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3250, session=<eqatIn1KnL2sEgAD>
+2026-02-10T19:19:33.454085+00:00 mail dovecot: imap(user@mail.local)<3250><eqatIn1KnL2sEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:19:43.508894+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3267, session=<uhlHI31KDKKsEgAD>
+2026-02-10T19:19:43.520720+00:00 mail dovecot: imap(user@mail.local)<3267><uhlHI31KDKKsEgAD>: Disconnected: Logged out in=53 out=865 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:19:53.572502+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3284, session=<87TgI31KML6sEgAD>
+2026-02-10T19:19:53.582690+00:00 mail dovecot: imap(user@mail.local)<3284><87TgI31KML6sEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:20:03.626063+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3301, session=<KyF6JH1KFuCsEgAD>
+2026-02-10T19:20:03.634631+00:00 mail dovecot: imap(user@mail.local)<3301><KyF6JH1KFuCsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:20:13.669498+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3318, session=<g2ATJX1KktCsEgAD>
+2026-02-10T19:20:13.677506+00:00 mail dovecot: imap(user@mail.local)<3318><g2ATJX1KktCsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:20:23.714229+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3335, session=<XqisJX1KnuCsEgAD>
+2026-02-10T19:20:23.723361+00:00 mail dovecot: imap(user@mail.local)<3335><XqisJX1KnuCsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:20:33.758667+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3352, session=<bO1FJn1KqpCsEgAD>
+2026-02-10T19:20:33.765706+00:00 mail dovecot: imap(user@mail.local)<3352><bO1FJn1KqpCsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:20:43.798135+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3369, session=<yyHfJn1K4LCsEgAD>
+2026-02-10T19:20:43.805479+00:00 mail dovecot: imap(user@mail.local)<3369><yyHfJn1K4LCsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:20:53.841874+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3386, session=</ll4J31KDK+sEgAD>
+2026-02-10T19:20:53.849217+00:00 mail dovecot: imap(user@mail.local)<3386></ll4J31KDK+sEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:21:03.884637+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3403, session=<aJwRKH1KAsisEgAD>
+2026-02-10T19:21:03.891031+00:00 mail dovecot: imap(user@mail.local)<3403><aJwRKH1KAsisEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:21:13.923077+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3420, session=<ycyqKH1K6rysEgAD>
+2026-02-10T19:21:13.930182+00:00 mail dovecot: imap(user@mail.local)<3420><ycyqKH1K6rysEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:21:23.964452+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3437, session=<CgREKX1KhpisEgAD>
+2026-02-10T19:21:23.971176+00:00 mail dovecot: imap(user@mail.local)<3437><CgREKX1KhpisEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:21:34.005842+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3454, session=<kDzdKX1K5OesEgAD>
+2026-02-10T19:21:34.012013+00:00 mail dovecot: imap(user@mail.local)<3454><kDzdKX1K5OesEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:21:44.044559+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3471, session=<FGh2Kn1KLN2sEgAD>
+2026-02-10T19:21:44.051352+00:00 mail dovecot: imap(user@mail.local)<3471><FGh2Kn1KLN2sEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:21:54.085997+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3488, session=<jKAPK31Kvr6sEgAD>
+2026-02-10T19:21:54.093076+00:00 mail dovecot: imap(user@mail.local)<3488><jKAPK31Kvr6sEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:22:04.127996+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3505, session=<h9yoK31KFpWsEgAD>
+2026-02-10T19:22:04.135008+00:00 mail dovecot: imap(user@mail.local)<3505><h9yoK31KFpWsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:22:14.167006+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3522, session=<Ig1CLH1KftasEgAD>
+2026-02-10T19:22:14.174298+00:00 mail dovecot: imap(user@mail.local)<3522><Ig1CLH1KftasEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:22:24.208846+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3539, session=<pUbbLH1KAtasEgAD>
+2026-02-10T19:22:24.215558+00:00 mail dovecot: imap(user@mail.local)<3539><pUbbLH1KAtasEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:22:34.250492+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3556, session=<XX50LX1K6OKsEgAD>
+2026-02-10T19:22:34.257213+00:00 mail dovecot: imap(user@mail.local)<3556><XX50LX1K6OKsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:22:44.288700+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3573, session=<hqoNLn1KBrWsEgAD>
+2026-02-10T19:22:44.295792+00:00 mail dovecot: imap(user@mail.local)<3573><hqoNLn1KBrWsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:22:54.337840+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3590, session=<5gCnLn1KstmsEgAD>
+2026-02-10T19:22:54.344584+00:00 mail dovecot: imap(user@mail.local)<3590><5gCnLn1KstmsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:22:56.800372+00:00 mail postfix/submission/smtpd[3594]: connect from unknown[172.18.0.1]
+2026-02-10T19:22:56.887176+00:00 mail postfix/trivial-rewrite[3597]: warning: do not list domain mail.local in BOTH mydestination and virtual_mailbox_domains
+2026-02-10T19:22:56.913254+00:00 mail postfix/submission/smtpd[3594]: DE8F63E7: client=unknown[172.18.0.1], sasl_method=PLAIN, sasl_username=user@mail.local
+2026-02-10T19:22:56.917024+00:00 mail postfix/sender-cleanup/cleanup[3598]: DE8F63E7: replace: header MIME-Version: 1.0 from unknown[172.18.0.1]; from=<user@mail.local> to=<recipient@example.com> proto=ESMTP helo=<[10.175.205.223]>: MIME-Version: 1.0
+2026-02-10T19:22:56.917076+00:00 mail postfix/sender-cleanup/cleanup[3598]: DE8F63E7: message-id=<>
+2026-02-10T19:22:56.964841+00:00 mail opendkim[751]: DE8F63E7: no signing table match for 'user@mail.local'
+2026-02-10T19:22:56.977804+00:00 mail opendkim[751]: DE8F63E7: no signature data
+2026-02-10T19:22:56.987805+00:00 mail postfix/submission/smtpd[3594]: disconnect from unknown[172.18.0.1] ehlo=1 auth=1 mail=1 rcpt=1 data=1 quit=1 commands=6
+2026-02-10T19:22:56.989635+00:00 mail postfix/qmgr[866]: DE8F63E7: from=<user@mail.local>, size=465, nrcpt=1 (queue active)
+2026-02-10T19:22:57.670333+00:00 mail postfix/smtpd-amavis/smtpd[3601]: connect from localhost[127.0.0.1]
+2026-02-10T19:22:57.673700+00:00 mail postfix/trivial-rewrite[3597]: warning: do not list domain mail.local in BOTH mydestination and virtual_mailbox_domains
+2026-02-10T19:22:57.685519+00:00 mail postfix/smtpd-amavis/smtpd[3601]: A74983F0: client=localhost[127.0.0.1]
+2026-02-10T19:22:57.692374+00:00 mail postfix/cleanup[3605]: A74983F0: message-id=<DSNrw0roMJnwfP4@mail.local>
+2026-02-10T19:22:57.700375+00:00 mail postfix/qmgr[866]: A74983F0: from=<>, size=2531, nrcpt=1 (queue active)
+2026-02-10T19:22:57.700856+00:00 mail postfix/trivial-rewrite[3597]: warning: do not list domain mail.local in BOTH mydestination and virtual_mailbox_domains
+2026-02-10T19:22:57.713225+00:00 mail amavis[914]: (00914-01) Blocked BAD-HEADER-0 {BouncedOpenRelay,Quarantined}, [172.18.0.1]:53086 <user@mail.local> -> <recipient@example.com>, quarantine: r/badh-rw0roMJnwfP4, Queue-ID: DE8F63E7, mail_id: rw0roMJnwfP4, Hits: -, size: 431, 577 ms
+2026-02-10T19:22:57.717312+00:00 mail postfix/smtp-amavis/smtp[3599]: DE8F63E7: to=<recipient@example.com>, relay=127.0.0.1[127.0.0.1]:10024, delay=0.83, delays=0.1/0.02/0.25/0.46, dsn=2.5.0, status=sent (250 2.5.0 Ok, id=00914-01, BOUNCE)
+2026-02-10T19:22:57.717834+00:00 mail postfix/qmgr[866]: DE8F63E7: removed
+2026-02-10T19:22:57.735806+00:00 mail postfix/local[3606]: A74983F0: to=<user@mail.local>, relay=local, delay=0.06, delays=0.03/0.01/0/0.02, dsn=5.1.1, status=bounced (unknown user: "user")
+2026-02-10T19:22:57.737413+00:00 mail postfix/qmgr[866]: A74983F0: removed
+2026-02-10T19:23:04.380503+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3618, session=<nTpAL31K1pOsEgAD>
+2026-02-10T19:23:04.388225+00:00 mail dovecot: imap(user@mail.local)<3618><nTpAL31K1pOsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:23:14.424133+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3635, session=<1HnZL31KMIysEgAD>
+2026-02-10T19:23:14.432097+00:00 mail dovecot: imap(user@mail.local)<3635><1HnZL31KMIysEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:23:24.457858+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3652, session=<CJtyMH1KTIGsEgAD>
+2026-02-10T19:23:24.464571+00:00 mail dovecot: imap(user@mail.local)<3652><CJtyMH1KTIGsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:23:34.499087+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3669, session=<+tELMX1KzrGsEgAD>
+2026-02-10T19:23:34.506088+00:00 mail dovecot: imap(user@mail.local)<3669><+tELMX1KzrGsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:23:44.538126+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3686, session=<BQGlMX1KJqGsEgAD>
+2026-02-10T19:23:44.545268+00:00 mail dovecot: imap(user@mail.local)<3686><BQGlMX1KJqGsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:23:54.580541+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3703, session=<Gjk+Mn1KOqCsEgAD>
+2026-02-10T19:23:54.587554+00:00 mail dovecot: imap(user@mail.local)<3703><Gjk+Mn1KOqCsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:24:04.621987+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3720, session=<cHPXMn1KxLCsEgAD>
+2026-02-10T19:24:04.628553+00:00 mail dovecot: imap(user@mail.local)<3720><cHPXMn1KxLCsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:24:09.692538+00:00 mail postfix/postfix-script[3865]: refreshing the Postfix mail system
+2026-02-10T19:24:09.709522+00:00 mail postfix/master[864]: reload -- version 3.7.11, configuration /etc/postfix
+2026-02-10T19:24:09.717166+00:00 mail postfix/anvil[3596]: statistics: max connection rate 1/60s for (submission:172.18.0.1) at Feb 10 19:22:56
+2026-02-10T19:24:09.717278+00:00 mail postfix/anvil[3596]: statistics: max connection count 1 for (submission:172.18.0.1) at Feb 10 19:22:56
+2026-02-10T19:24:09.717311+00:00 mail postfix/anvil[3596]: statistics: max cache size 1 at Feb 10 19:22:56
+2026-02-10T19:24:09.727883+00:00 mail dovecot: master: Warning: SIGHUP received - reloading configuration
+2026-02-10T19:24:10.116193+00:00 mail amavis[808]: (!)Net::Server: 2026/02/10-19:24:10 Re-exec server during HUP
+2026-02-10T19:24:10.142187+00:00 mail postfix/smtpd-amavis/smtpd[3601]: disconnect from localhost[127.0.0.1] ehlo=1 mail=1 rcpt=1 data=1 commands=4
+2026-02-10T19:24:10.964390+00:00 mail amavis[808]: starting. (warm) /usr/sbin/amavisd at mail.local amavis-2.13.0 (20230106), Unicode aware, LC_CTYPE="C.UTF-8"
+2026-02-10T19:24:10.964488+00:00 mail amavis[808]: perl=5.036000, user=999, EUID: 999 (999);  group=(), EGID: 999 999 (999 999)
+2026-02-10T19:24:11.101109+00:00 mail amavis[808]: Net::Server: Group Not Defined.  Defaulting to EGID '999 999'
+2026-02-10T19:24:11.101280+00:00 mail amavis[808]: Net::Server: User Not Defined.  Defaulting to EUID '999'
+2026-02-10T19:24:11.118820+00:00 mail amavis[808]: No ext program for   .zoo, tried: zoo
+2026-02-10T19:24:11.119114+00:00 mail amavis[808]: No ext program for   .doc, tried: ripole
+2026-02-10T19:24:11.120086+00:00 mail amavis[808]: No ext program for   .zst, tried: unzstd
+2026-02-10T19:24:11.120161+00:00 mail amavis[808]: No decoder for       .F   
+2026-02-10T19:24:11.120177+00:00 mail amavis[808]: No decoder for       .doc 
+2026-02-10T19:24:11.120189+00:00 mail amavis[808]: No decoder for       .zoo 
+2026-02-10T19:24:11.120201+00:00 mail amavis[808]: No decoder for       .zst 
+2026-02-10T19:24:14.728920+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3903, session=<3qtxM31KXresEgAD>
+2026-02-10T19:24:14.736298+00:00 mail dovecot: imap(user@mail.local)<3903><3qtxM31KXresEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:24:24.771584+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3920, session=<8+cKNH1KnrOsEgAD>
+2026-02-10T19:24:24.780709+00:00 mail dovecot: imap(user@mail.local)<3920><8+cKNH1KnrOsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:24:34.826339+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3937, session=<Q0akNH1KCJysEgAD>
+2026-02-10T19:24:34.835970+00:00 mail dovecot: imap(user@mail.local)<3937><Q0akNH1KCJysEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:24:41.800854+00:00 mail postfix/submission/smtpd[3947]: connect from unknown[172.18.0.1]
+2026-02-10T19:24:41.862181+00:00 mail postfix/trivial-rewrite[3950]: warning: do not list domain mail.local in BOTH mydestination and virtual_mailbox_domains
+2026-02-10T19:24:41.865243+00:00 mail postfix/trivial-rewrite[3950]: warning: do not list domain mail.local in BOTH mydestination and virtual_mailbox_domains
+2026-02-10T19:24:41.877278+00:00 mail postfix/submission/smtpd[3947]: D61E839A: client=unknown[172.18.0.1], sasl_method=PLAIN, sasl_username=sender@mail.local
+2026-02-10T19:24:41.880672+00:00 mail postfix/sender-cleanup/cleanup[3951]: D61E839A: replace: header MIME-Version: 1.0 from unknown[172.18.0.1]; from=<sender@mail.local> to=<user@mail.local> proto=ESMTP helo=<[10.175.205.223]>: MIME-Version: 1.0
+2026-02-10T19:24:41.880733+00:00 mail postfix/sender-cleanup/cleanup[3951]: D61E839A: message-id=<>
+2026-02-10T19:24:41.925181+00:00 mail opendkim[751]: D61E839A: no signing table match for 'sender@mail.local'
+2026-02-10T19:24:41.929570+00:00 mail opendkim[751]: D61E839A: no signature data
+2026-02-10T19:24:41.939926+00:00 mail postfix/qmgr[3871]: D61E839A: from=<sender@mail.local>, size=459, nrcpt=1 (queue active)
+2026-02-10T19:24:41.942387+00:00 mail postfix/submission/smtpd[3947]: disconnect from unknown[172.18.0.1] ehlo=1 auth=1 mail=1 rcpt=1 data=1 quit=1 commands=6
+2026-02-10T19:24:42.158454+00:00 mail postfix/smtpd-amavis/smtpd[3957]: connect from localhost[127.0.0.1]
+2026-02-10T19:24:42.162006+00:00 mail postfix/trivial-rewrite[3950]: warning: do not list domain mail.local in BOTH mydestination and virtual_mailbox_domains
+2026-02-10T19:24:42.173247+00:00 mail postfix/smtpd-amavis/smtpd[3957]: 2A3E23ED: client=localhost[127.0.0.1]
+2026-02-10T19:24:42.177891+00:00 mail postfix/cleanup[3958]: 2A3E23ED: message-id=<DSNDf9x2geknKfA@mail.local>
+2026-02-10T19:24:42.186006+00:00 mail postfix/qmgr[3871]: 2A3E23ED: from=<>, size=2524, nrcpt=1 (queue active)
+2026-02-10T19:24:42.186456+00:00 mail postfix/trivial-rewrite[3950]: warning: do not list domain mail.local in BOTH mydestination and virtual_mailbox_domains
+2026-02-10T19:24:42.190854+00:00 mail amavis[3891]: (03891-01) Blocked BAD-HEADER-0 {BouncedInbound,Quarantined}, [172.18.0.1]:40976 <sender@mail.local> -> <user@mail.local>, quarantine: D/badh-Df9x2geknKfA, Queue-ID: D61E839A, mail_id: Df9x2geknKfA, Hits: -, size: 425, 231 ms
+2026-02-10T19:24:42.193122+00:00 mail postfix/smtp-amavis/smtp[3955]: D61E839A: to=<user@mail.local>, relay=127.0.0.1[127.0.0.1]:10024, delay=0.33, delays=0.08/0.02/0.01/0.23, dsn=2.5.0, status=sent (250 2.5.0 Ok, id=03891-01, BOUNCE)
+2026-02-10T19:24:42.193606+00:00 mail postfix/qmgr[3871]: D61E839A: removed
+2026-02-10T19:24:42.215695+00:00 mail postfix/local[3959]: 2A3E23ED: to=<sender@mail.local>, relay=local, delay=0.05, delays=0.02/0.01/0/0.02, dsn=5.1.1, status=bounced (unknown user: "sender")
+2026-02-10T19:24:42.216707+00:00 mail postfix/qmgr[3871]: 2A3E23ED: removed
+2026-02-10T19:24:44.868632+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3965, session=<Tow9NX1K8M2sEgAD>
+2026-02-10T19:24:44.875160+00:00 mail dovecot: imap(user@mail.local)<3965><Tow9NX1K8M2sEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:24:54.909012+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3982, session=<28bWNX1KqMmsEgAD>
+2026-02-10T19:24:54.916109+00:00 mail dovecot: imap(user@mail.local)<3982><28bWNX1KqMmsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:25:04.969300+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=3999, session=<0C1wNn1KRNasEgAD>
+2026-02-10T19:25:04.989643+00:00 mail dovecot: imap(user@mail.local)<3999><0C1wNn1KRNasEgAD>: Disconnected: Logged out in=53 out=865 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:25:11.516864+00:00 mail dovecot: imap-login: Login: user=<sender@mail.local>, method=PLAIN, rip=172.18.0.1, lip=172.18.0.2, mpid=4010, session=<KC7UNn1KCM6sEgAB>
+2026-02-10T19:25:11.545518+00:00 mail dovecot: imap(sender@mail.local)<4010><KC7UNn1KCM6sEgAB>: Disconnected: Logged out in=50 out=865 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:25:15.020022+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4018, session=<xaQJN31KuKusEgAD>
+2026-02-10T19:25:15.027408+00:00 mail dovecot: imap(user@mail.local)<4018><xaQJN31KuKusEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:25:25.062090+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4035, session=<Ad6iN31KDq2sEgAD>
+2026-02-10T19:25:25.069777+00:00 mail dovecot: imap(user@mail.local)<4035><Ad6iN31KDq2sEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:25:50.167947+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4073, session=<gvIhOX1K3LesEgAD>
+2026-02-10T19:25:50.175950+00:00 mail dovecot: imap(user@mail.local)<4073><gvIhOX1K3LesEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:26:00.211300+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4090, session=<wTW7OX1KDomsEgAD>
+2026-02-10T19:26:00.217704+00:00 mail dovecot: imap(user@mail.local)<4090><wTW7OX1KDomsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:26:10.250017+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4107, session=<gWJUOn1K1qysEgAD>
+2026-02-10T19:26:10.256453+00:00 mail dovecot: imap(user@mail.local)<4107><gWJUOn1K1qysEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:26:20.292332+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4124, session=<XpvtOn1KWJGsEgAD>
+2026-02-10T19:26:20.299004+00:00 mail dovecot: imap(user@mail.local)<4124><XpvtOn1KWJGsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:26:30.333016+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4141, session=<p9SGO31K3uqsEgAD>
+2026-02-10T19:26:30.339268+00:00 mail dovecot: imap(user@mail.local)<4141><p9SGO31K3uqsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:26:40.391720+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4158, session=<xzYgPH1KOtesEgAD>
+2026-02-10T19:26:40.410326+00:00 mail dovecot: imap(user@mail.local)<4158><xzYgPH1KOtesEgAD>: Disconnected: Logged out in=53 out=865 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:26:50.445770+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4175, session=<Dbm5PH1KyuSsEgAD>
+2026-02-10T19:26:50.452120+00:00 mail dovecot: imap(user@mail.local)<4175><Dbm5PH1KyuSsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:27:00.485254+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4192, session=<GOlSPX1KwtisEgAD>
+2026-02-10T19:27:00.491749+00:00 mail dovecot: imap(user@mail.local)<4192><GOlSPX1KwtisEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:27:10.523816+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4209, session=<bBjsPX1K6OmsEgAD>
+2026-02-10T19:27:10.530405+00:00 mail dovecot: imap(user@mail.local)<4209><bBjsPX1K6OmsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:27:20.564476+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4226, session=<tUqFPn1KGLWsEgAD>
+2026-02-10T19:27:20.571110+00:00 mail dovecot: imap(user@mail.local)<4226><tUqFPn1KGLWsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:27:30.606078+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4243, session=<tYYeP31KBOqsEgAD>
+2026-02-10T19:27:30.612998+00:00 mail dovecot: imap(user@mail.local)<4243><tYYeP31KBOqsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:27:40.644816+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4260, session=<TbO3P31KzoSsEgAD>
+2026-02-10T19:27:40.651674+00:00 mail dovecot: imap(user@mail.local)<4260><TbO3P31KzoSsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:27:50.685939+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4277, session=<q+pQQH1K4rOsEgAD>
+2026-02-10T19:27:50.692534+00:00 mail dovecot: imap(user@mail.local)<4277><q+pQQH1K4rOsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:28:00.727051+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4294, session=<VyHqQH1KisOsEgAD>
+2026-02-10T19:28:00.733487+00:00 mail dovecot: imap(user@mail.local)<4294><VyHqQH1KisOsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:28:02.095742+00:00 mail postfix/anvil[3949]: statistics: max connection rate 1/60s for (submission:172.18.0.1) at Feb 10 19:24:41
+2026-02-10T19:28:02.095818+00:00 mail postfix/anvil[3949]: statistics: max connection count 1 for (submission:172.18.0.1) at Feb 10 19:24:41
+2026-02-10T19:28:02.095842+00:00 mail postfix/anvil[3949]: statistics: max cache size 1 at Feb 10 19:24:41
+2026-02-10T19:28:10.765426+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4311, session=<jk+DQX1KvuusEgAD>
+2026-02-10T19:28:10.772423+00:00 mail dovecot: imap(user@mail.local)<4311><jk+DQX1KvuusEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:28:20.806869+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4328, session=<fYYcQn1KwNWsEgAD>
+2026-02-10T19:28:20.813072+00:00 mail dovecot: imap(user@mail.local)<4328><fYYcQn1KwNWsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:28:30.847458+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4345, session=<Ory1Qn1KFs+sEgAD>
+2026-02-10T19:28:30.853855+00:00 mail dovecot: imap(user@mail.local)<4345><Ory1Qn1KFs+sEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:28:40.886060+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4362, session=<wOhOQ31K4pmsEgAD>
+2026-02-10T19:28:40.892508+00:00 mail dovecot: imap(user@mail.local)<4362><wOhOQ31K4pmsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:28:48.365795+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.1, lip=172.18.0.2, mpid=4376, session=<zgTBQ31KJrOsEgAB>
+2026-02-10T19:28:48.375631+00:00 mail dovecot: imap(user@mail.local)<4376><zgTBQ31KJrOsEgAB>: Disconnected: Logged out in=50 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:28:50.929549+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4381, session=<CijoQ31KApysEgAD>
+2026-02-10T19:28:50.936415+00:00 mail dovecot: imap(user@mail.local)<4381><CijoQ31KApysEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:29:00.971528+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4398, session=<XmKBRH1KtuGsEgAD>
+2026-02-10T19:29:00.977755+00:00 mail dovecot: imap(user@mail.local)<4398><XmKBRH1KtuGsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0
+2026-02-10T19:29:11.010209+00:00 mail dovecot: imap-login: Login: user=<user@mail.local>, method=PLAIN, rip=172.18.0.3, lip=172.18.0.2, mpid=4415, session=<vZAaRX1KjNOsEgAD>
+2026-02-10T19:29:11.016659+00:00 mail dovecot: imap(user@mail.local)<4415><vZAaRX1KjNOsEgAD>: Disconnected: Logged out in=53 out=857 deleted=0 expunged=0 trashed=0 hdr_count=0 hdr_bytes=0 body_count=0 body_bytes=0

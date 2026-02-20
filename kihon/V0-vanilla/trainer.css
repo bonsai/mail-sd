@@ -1,0 +1,94 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+}
+
+.app-header {
+  background: #004a8f;
+  color: #fff;
+  padding: 12px 16px;
+}
+
+.app-main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.status-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+
+.question-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 12px;
+}
+
+.question-text {
+  margin-bottom: 12px;
+}
+
+.options button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: #fff;
+}
+
+.options button.selected {
+  border-color: #004a8f;
+  background: #e6f1ff;
+}
+
+.feedback {
+  margin: 8px 0 12px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.feedback.correct {
+  background: #e6f6e6;
+  color: #146314;
+}
+
+.feedback.wrong {
+  background: #ffecec;
+  color: #a60000;
+}
+
+.controls {
+  text-align: right;
+}
+
+#next-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  background: #004a8f;
+  color: #fff;
+}
+
+.hidden {
+  display: none;
+}
+
+.result {
+  margin-top: 16px;
+  padding: 12px;
+  background: #fff;
+  border-radius: 8px;
+}
+

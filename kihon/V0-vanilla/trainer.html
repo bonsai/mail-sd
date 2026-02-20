@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>資格試験トレーナー</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="trainer.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>資格試験トレーナー</h1>
+    <p class="exam-name">宅建士 / 権利関係</p>
+  </header>
+
+  <main class="app-main">
+    <section class="status-bar">
+      <span id="question-counter">Q 1 / 5</span>
+      <span id="score">正答 0 / 0</span>
+    </section>
+
+    <section class="question-card">
+      <div id="question-text" class="question-text"></div>
+      <div id="options" class="options"></div>
+    </section>
+
+    <section id="feedback" class="feedback hidden"></section>
+
+    <section class="controls">
+      <button id="next-btn" disabled>次の問題へ</button>
+    </section>
+
+    <section id="result" class="result hidden"></section>
+  </main>
+
+  <script src="trainer.js"></script>
+</body>
+</html>
+

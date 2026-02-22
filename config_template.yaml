@@ -1,0 +1,38 @@
+# ImgMonopoly 設定ファイル
+# このファイルでシステムの動作をカスタマイズできます
+
+# 基本設定
+inbox: ""  # 入力フォルダのパス（空の場合はデフォルトを使用）
+archive: ""  # アーカイブフォルダのパス（空の場合はデフォルトを使用）
+batch_size: 5  # バッチ処理サイズ
+model_name: "Qwen/Qwen2-VL-2B-Instruct"  # 使用するAIモデル
+log_level: "INFO"  # ログレベル (DEBUG, INFO, WARNING, ERROR, CRITICAL)
+max_workers: 1  # 並行処理ワーカー数
+
+# サポートされる画像形式
+supported_formats:
+  - ".png"
+  - ".jpg"
+  - ".jpeg"
+  - ".bmp"
+  - ".gif"
+  - ".tiff"
+
+# データベース設定
+database:
+  path: ""  # データベースファイルパス（空の場合はデフォルトを使用）
+  backup_enabled: true  # バックアップを有効にする
+  backup_interval: 24  # バックアップ間隔（時間）
+
+# 処理設定
+processing:
+  enable_text_extraction: true  # テキスト抽出を有効にする
+  enable_classification: true  # 画像分類を有効にする
+  confidence_threshold: 0.7  # 分類信頼度の閾値（0.0-1.0）
+  max_tokens: 256  # AIモデルの最大トークン数
+
+# ストレージ設定
+storage:
+  keep_original: false  # 元ファイルを保持する（falseの場合は移動）
+  organize_by_date: true  # 日付別に整理する
+  organize_by_category: true  # カテゴリ別に整理する
